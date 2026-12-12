@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 22 (12 Dec 2026)
+
+- File boxes on the web page now work on phones: before, some phones greyed out every file so nothing could be chosen.
+- Lemmings can now be converted with the Amiga version's music and sound effects (SAM FPGA Enhanced Edition), made by the board from your own copy of the Amiga CDTV version.
+
 ## Build 20 (12 Dec 2026)
 
 - Small fixes and improvements.
