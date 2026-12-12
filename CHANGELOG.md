@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 17 (12 Dec 2026)
+
+- The diagnostic ROM now finds an original SAM disk drive properly (it said no disk interfaces before).
+
 ## Build 16 (12 Dec 2026)
 
 - ROM slot 16 now comes with the SAM diagnostic ROM, which tests the SAM itself and shows its results on the Diagnostics tab. It's kept up to date with the firmware; remove it or use slot 16 for another ROM and it stays out of the way.
