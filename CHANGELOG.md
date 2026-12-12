@@ -4,7 +4,8 @@ Newest first.
 
 ## Build 11 (12 Dec 2026)
 
-- Small fixes and improvements.
+- Auto updates now cover the FPGA firmware too, and install the ESP32 and FPGA parts in the right order with one button.
+- The Try it button only appears when it's needed to rescue a board whose FPGA isn't starting.
 
 ## Build 10 (12 Dec 2026)
 
