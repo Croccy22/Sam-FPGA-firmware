@@ -1,6 +1,10 @@
-# SAM FPGA ESP32 firmware: changes
+# SAM FPGA firmware: changes
 
 Newest first.
+
+## Build 11 (12 Dec 2026)
+
+- Small fixes and improvements.
 
 ## Build 10 (12 Dec 2026)
 
