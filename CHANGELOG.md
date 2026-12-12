@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 13 (12 Dec 2026)
+
+- Small fixes and improvements.
+
 ## FPGA firmware V2 build 201 (12 Dec 2026)
 
 - The Bluetooth mouse's scroll wheel now works.
