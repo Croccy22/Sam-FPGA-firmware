@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 12 (12 Dec 2026)
+
+- When the SAM runs the diagnostic ROM, the Diagnostics tab shows its results as they come in, with help on what to check for any fault it finds.
+
 ## Build 11 (12 Dec 2026)
 
 - Auto updates now cover the FPGA firmware too, and install the ESP32 and FPGA parts in the right order with one button.
