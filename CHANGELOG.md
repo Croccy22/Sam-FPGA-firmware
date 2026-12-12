@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 16 (12 Dec 2026)
+
+- ROM slot 16 now comes with the SAM diagnostic ROM, which tests the SAM itself and shows its results on the Diagnostics tab. It's kept up to date with the firmware; remove it or use slot 16 for another ROM and it stays out of the way.
+
 ## Build 15 (12 Dec 2026)
 
 - The Diagnostics tab is simpler: a few plain checks that say what to do if something's wrong, the diagnostic ROM's results, and a Download diagnostics package button that saves everything else in one zip file.
