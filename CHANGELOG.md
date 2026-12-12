@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 18 (12 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 17 (12 Dec 2026)
 
 - The diagnostic ROM now finds an original SAM disk drive properly (it said no disk interfaces before).
