@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 15 (12 Dec 2026)
+
+- The Diagnostics tab is simpler: a few plain checks that say what to do if something's wrong, the diagnostic ROM's results, and a Download diagnostics package button that saves everything else in one zip file.
+
 ## Build 14 (12 Dec 2026)
 
 - Small fixes and improvements.
