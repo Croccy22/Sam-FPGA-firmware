@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 23 (12 Dec 2026)
+
+- The diagnostic ROM is now built in to ROM slot 2, always there to choose, and ROM slot 16 is free for your own ROMs again.
+
 ## Build 22 (12 Dec 2026)
 
 - File boxes on the web page now work on phones: before, some phones greyed out every file so nothing could be chosen.
