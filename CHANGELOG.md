@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 10 (12 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 9 (12 Dec 2026)
 
 - Tidier wording on the Update tab.
