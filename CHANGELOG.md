@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 201 (12 Dec 2026)
+
+- The Bluetooth mouse's scroll wheel now works.
+- The FPGA firmware can now be updated from the Update tab with Update now.
+
 ## Build 12 (12 Dec 2026)
 
 - When the SAM runs the diagnostic ROM, the Diagnostics tab shows its results as they come in, with help on what to check for any fault it finds.
