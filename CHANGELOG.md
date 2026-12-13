@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 24 (13 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 23 (12 Dec 2026)
 
 - The diagnostic ROM is now built in to ROM slot 2, always there to choose, and ROM slot 16 is free for your own ROMs again.
