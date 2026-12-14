@@ -2,6 +2,13 @@
 
 Newest first.
 
+## Build 34 (14 Dec 2026)
+
+- samvid videos use the blitter: about twice the picture data when streaming from the card and two and a half times when the video fits in memory, so the picture is much sharper (convert videos again with the new svdconv).
+- The LED progress bar no longer flickers while ESP32 firmware is updating.
+- The channel lights on the OLED's equaliser page now go out when SAMantha falls silent.
+- On the colour OLED, holding the button shows NMI in amber, turning red for RESET.
+
 ## FPGA firmware V2 build 212 (14 Dec 2026)
 
 - The blitter can draw sprites with see-through pixels at their edges, and at odd pixel positions.
