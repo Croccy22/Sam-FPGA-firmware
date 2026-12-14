@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 26 (14 Dec 2026)
+
+- Small fixes and improvements.
+
 ## FPGA firmware V2 build 208 (13 Dec 2026)
 
 - The board has a blitter: SAM programs can now have the board copy and fill areas of the screen (with see-through sprites) about four times faster than the Z80 can.
