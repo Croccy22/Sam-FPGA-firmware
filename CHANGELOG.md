@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 31 (14 Dec 2026)
+
+- The blitter can draw sprites with see-through pixels at their edges, and at odd pixel positions, without extra work from the program.
+
 ## Build 29 (14 Dec 2026)
 
 - Small fixes and improvements.
