@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 36 (14 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 35 (14 Dec 2026)
 
 - Fixed: samvid videos no longer pause for a moment every second or so while the sound plays on (convert videos again to get the fixed player).
