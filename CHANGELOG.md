@@ -2,6 +2,12 @@
 
 Newest first.
 
+## FPGA firmware V2 build 212 (14 Dec 2026)
+
+- The blitter can draw sprites with see-through pixels at their edges, and at odd pixel positions.
+- Programs that use the blitter no longer miss frame interrupts, so music and clocks keep their proper speed while it draws.
+- The blitter can copy from a program's own data in the SAM's memory as it changes, so games can draw straight from their levels.
+
 ## Build 32 (14 Dec 2026)
 
 - Programs that use the blitter no longer miss frame interrupts, so music and clocks keep their proper speed while it draws.
