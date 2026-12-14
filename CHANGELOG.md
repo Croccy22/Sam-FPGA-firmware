@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 37 (14 Dec 2026)
+
+- The desktop's menus slide open and close instantly, and windows move whole and draw faster, on boards with FPGA firmware build 212 or newer.
+
 ## Build 36 (14 Dec 2026)
 
 - Small fixes and improvements.
