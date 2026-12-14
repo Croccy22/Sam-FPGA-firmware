@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 27 (14 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 26 (14 Dec 2026)
 
 - Small fixes and improvements.
