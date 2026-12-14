@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 35 (14 Dec 2026)
+
+- Fixed: samvid videos no longer pause for a moment every second or so while the sound plays on (convert videos again to get the fixed player).
+- Fixed: samvid videos no longer stop for a moment every second or so (convert videos again to get the fixed player).
+
 ## Build 34 (14 Dec 2026)
 
 - samvid videos use the blitter: about twice the picture data when streaming from the card and two and a half times when the video fits in memory, so the picture is much sharper (convert videos again with the new svdconv).
