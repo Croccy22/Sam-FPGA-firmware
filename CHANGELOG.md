@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 39 (15 Dec 2026)
+
+- With the latest FPGA firmware, the desktop's title bar glows with a sunset of colours while staying in its sharp 512-pixel mode.
+
 ## Build 37 (14 Dec 2026)
 
 - The desktop's menus slide open and close instantly, and windows move whole and draw faster, on boards with FPGA firmware build 212 or newer.
