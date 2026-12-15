@@ -2,6 +2,12 @@
 
 Newest first.
 
+## FPGA firmware V2 build 215 (15 Dec 2026)
+
+- Steadier timing inside the FPGA, with more room for new features.
+- SAMantha, the copper and the blitter use less of the FPGA.
+- Ready for the Bluetooth mouse to work as a real SAM mouse on the SAM's mouse socket (needs the socket wiring; a setting on the Input tab). In this build the green running light only flickers with mouse reads.
+
 ## FPGA firmware V2 build 214 (15 Dec 2026)
 
 - Steadier timing inside the FPGA, with more room for new features.
