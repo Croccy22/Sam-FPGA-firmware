@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 40 (15 Dec 2026)
+
+- The desktop's Control Panel can set the top title bar to a Blue, Chrome or Sunset gradient, or plain.
+
 ## Build 39 (15 Dec 2026)
 
 - With the latest FPGA firmware, the desktop's title bar glows with a sunset of colours while staying in its sharp 512-pixel mode.
