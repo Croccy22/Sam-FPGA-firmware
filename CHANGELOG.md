@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 41 (15 Dec 2026)
+
+- The Bluetooth mouse can work as a real SAM mouse on boards connected to the SAM's mouse socket (a new setting on the Input tab).
+
 ## Build 40 (15 Dec 2026)
 
 - The desktop's Control Panel can set the top title bar to a Blue, Chrome or Sunset gradient, or plain.
