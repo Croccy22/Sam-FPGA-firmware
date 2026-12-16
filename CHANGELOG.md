@@ -2,6 +2,17 @@
 
 Newest first.
 
+## Build 45 (16 Dec 2026)
+
+- In SAM Desktop's Control Panel, the Top bar's right arrow is no longer hidden under the Default button.
+- The Bluetooth mouse now works as the SAM's own mouse with all SAM software: the Input tab has a single Bluetooth mouse setting.
+- Converting Lemmings for ADOS lets you choose the blitter and the Amiga sound, either, both or neither, and no longer changes the game's mouse.
+- On the Music tab, the message after Load MOD Player clears itself once the player has had time to start.
+- When you start copying files, a download or a conversion, the page now scrolls to show its progress.
+- The Music tab shows your own MOD files and the internet radio as separate cards.
+- Type MODPLAYER, SAMTERM or VOICEBOX at the SAM's prompt to start those programs (needs ADOS's extension, ADOX, loaded).
+- A VoiceBox demo is on the card: type a sentence and hear it spoken.
+
 ## Build 44 (16 Dec 2026)
 
 - Small fixes and improvements.
