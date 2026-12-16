@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 48 (16 Dec 2026)
+
+- The Update tab's Start it now works as it did before (an attempt to make PCB V2 power-ons more reliable is taken back out).
+
 ## Build 47 (16 Dec 2026)
 
 - PCB V2 boards wait a few seconds after power-on before restarting the FPGA, so it starts reliably.
