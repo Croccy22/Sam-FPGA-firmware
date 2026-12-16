@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 49 (16 Dec 2026)
+
+- If the board's memory doesn't start properly, the board now starts it again by itself instead of the SAM freezing.
+- Games copied onto the card from a PC with their pictures now show them on the OLED while they load.
+
 ## Build 48 (16 Dec 2026)
 
 - The Update tab's Start it now works as it did before (an attempt to make PCB V2 power-ons more reliable is taken back out).
