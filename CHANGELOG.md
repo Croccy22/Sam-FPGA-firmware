@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 46 (16 Dec 2026)
+
+- PCB V2 boards start reliably at every power-on: the board restarts its FPGA once the power has settled.
+- The Update tab's Start it now waits for the FPGA to be ready before letting the SAM start.
+
 ## FPGA firmware V2 build 216 (16 Dec 2026)
 
 - Fixes the build before this one, which could make external memory unreliable on some boards (flaky starts, the diagnostic ROM stopping at the memory test, SAMantha's samples corrupted).
