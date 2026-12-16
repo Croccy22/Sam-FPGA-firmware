@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 47 (16 Dec 2026)
+
+- PCB V2 boards wait a few seconds after power-on before restarting the FPGA, so it starts reliably.
+
 ## Build 46 (16 Dec 2026)
 
 - PCB V2 boards start reliably at every power-on: the board restarts its FPGA once the power has settled.
