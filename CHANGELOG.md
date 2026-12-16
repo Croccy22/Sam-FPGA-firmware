@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 43 (16 Dec 2026)
+
+- Small fixes and improvements.
+
 ## FPGA firmware V2 build 215 (15 Dec 2026)
 
 - Steadier timing inside the FPGA, with more room for new features.
