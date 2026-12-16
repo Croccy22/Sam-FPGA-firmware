@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 216 (16 Dec 2026)
+
+- Fixes the build before this one, which could make external memory unreliable on some boards (flaky starts, the diagnostic ROM stopping at the memory test, SAMantha's samples corrupted).
+- The Bluetooth mouse works as the SAM's own mouse on the SAM's mouse socket (needs the socket wiring).
+
 ## Build 45 (16 Dec 2026)
 
 - In SAM Desktop's Control Panel, the Top bar's right arrow is no longer hidden under the Default button.
