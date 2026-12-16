@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 44 (16 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 43 (16 Dec 2026)
 
 - Small fixes and improvements.
