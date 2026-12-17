@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 51 (17 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 50 (17 Dec 2026)
 
 - ADOS's extensions (ADOX) now load when the SAM starts up in BASIC too, so the MODPLAYER, SAMTERM and VOICEBOX commands work straight away. Software started with Run gets all the memory, without them.
