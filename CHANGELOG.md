@@ -2,6 +2,13 @@
 
 Newest first.
 
+## Build 50 (17 Dec 2026)
+
+- ADOS's extensions (ADOX) now load when the SAM starts up in BASIC too, so the MODPLAYER, SAMTERM and VOICEBOX commands work straight away. Software started with Run gets all the memory, without them.
+- The SD Card tab has a Use ADOS Extensions tick box, to stop ADOS loading its extensions at start-up.
+- In Spectrum mode, pressing the SAM's NMI button makes what's on the screen the game's OLED picture (needs FPGA V2 build 218).
+- The diagnostics package includes the details of the board memory's start-up (FPGA V2 build 218).
+
 ## FPGA firmware V2 build 217 (17 Dec 2026)
 
 - If the board's memory doesn't start properly, the board now starts it again by itself instead of the SAM freezing.
