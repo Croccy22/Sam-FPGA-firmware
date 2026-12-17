@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 52 (17 Dec 2026)
+
+- Spectrum games that time their speech or sound with the CPU now run at the right speed again.
+- Spectrum games that wait for the top of the picture (such as Short Circuit) no longer flicker when converted.
+- Spectrum games that keep their music player in the 128's second screen memory no longer send their music to the MIDI port.
+
 ## Build 51 (17 Dec 2026)
 
 - Small fixes and improvements.
