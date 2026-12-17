@@ -2,6 +2,10 @@
 
 Newest first.
 
+## FPGA firmware V2 build 217 (17 Dec 2026)
+
+- If the board's memory doesn't start properly, the board now starts it again by itself instead of the SAM freezing.
+
 ## Build 49 (16 Dec 2026)
 
 - If the board's memory doesn't start properly, the board now starts it again by itself instead of the SAM freezing.
