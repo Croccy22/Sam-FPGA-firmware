@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 56 (18 Dec 2026)
+
+- Converted games that get a fix made for that game now say so by name in the converter's notes (for example "Robocop specific patch applied").
+
 ## Build 55 (18 Dec 2026)
 
 - Converted Robocop no longer shows black blocks or loses its fire button; convert it again.
