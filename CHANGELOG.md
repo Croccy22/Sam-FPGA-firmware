@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 54 (18 Dec 2026)
+
+- Spectrum games that set their own speed frame by frame (such as Robocop) now keep a steady speed instead of speeding up and slowing down. Convert them again to get the fix.
+- Spectrum games that keep their interrupt routine in one memory bank only are protected from crashing when an interrupt arrives while another bank is switched in.
+- Spectrum speech that plays with almost no pauses no longer slows down part-way through.
+
 ## Build 53 (18 Dec 2026)
 
 - Spectrum games that time their speech or sound with the CPU now run at the right speed again.
