@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 55 (18 Dec 2026)
+
+- Converted Robocop no longer shows black blocks or loses its fire button; convert it again.
+
 ## Build 54 (18 Dec 2026)
 
 - Spectrum games that set their own speed frame by frame (such as Robocop) now keep a steady speed instead of speeding up and slowing down. Convert them again to get the fix.
