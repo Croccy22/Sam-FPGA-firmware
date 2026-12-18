@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 53 (18 Dec 2026)
+
+- Spectrum games that time their speech or sound with the CPU now run at the right speed again.
+
 ## FPGA firmware V2 build 220 (17 Dec 2026)
 
 - The NMI button on the Spectrum interface saves a picture of the game you're playing, shown with it on the card.
