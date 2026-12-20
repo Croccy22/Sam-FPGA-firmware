@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 58 (20 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 56 (18 Dec 2026)
 
 - Converted games that get a fix made for that game now say so by name in the converter's notes (for example "Robocop specific patch applied").
