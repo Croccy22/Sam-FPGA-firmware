@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 60 (20 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 58 (20 Dec 2026)
 
 - Small fixes and improvements.
