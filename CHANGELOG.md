@@ -2,6 +2,13 @@
 
 Newest first.
 
+## FPGA firmware V2 build 223 (20 Dec 2026)
+
+- With the SAM mouse socket connected, the Bluetooth game controller works as the SAM's joystick 1 in every game, and its other buttons press keys (B = M, X = N, Y = B, L = Q, R = W, Start = Enter, Select = Space) for games that let you redefine keys.
+- Spectrum games that set their own speed frame by frame (such as Robocop) now keep a steady speed instead of speeding up and slowing down. Convert them again to get the fix.
+- Spectrum games that keep their interrupt routine in one memory bank only are protected from crashing when an interrupt arrives while another bank is switched in.
+- Spectrum speech that plays with almost no pauses no longer slows down part-way through.
+
 ## Build 60 (20 Dec 2026)
 
 - Small fixes and improvements.
