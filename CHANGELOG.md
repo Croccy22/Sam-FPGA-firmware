@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 224 (21 Dec 2026)
+
+- Two Bluetooth game controllers can be used at once: player 2 is the SAM's joystick 2 (keys 1 to 5), with its other buttons on keys of their own.
+- The web page's Input tab has a card for each player, a choice of player when pairing, and a Swap players button.
+
 ## Build 66 (21 Dec 2026)
 
 - Set up the Wi-Fi from the SAM: type WIFISETUP at the prompt, choose your network and type the passphrase. No phone needed.
