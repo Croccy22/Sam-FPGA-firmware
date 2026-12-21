@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 66 (21 Dec 2026)
+
+- Set up the Wi-Fi from the SAM: type WIFISETUP at the prompt, choose your network and type the passphrase. No phone needed.
+- The Sam-FPGA set-up network no longer disappears when a Wi-Fi network is chosen from the SAM and doesn't connect.
+
 ## Build 64 (21 Dec 2026)
 
 - Joining the Sam-FPGA set-up network from a phone or PC now opens the Wi-Fi page by itself, instead of the phone dropping back to mobile data.
