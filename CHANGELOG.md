@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 64 (21 Dec 2026)
+
+- Joining the Sam-FPGA set-up network from a phone or PC now opens the Wi-Fi page by itself, instead of the phone dropping back to mobile data.
+- The Sam-FPGA set-up network is easier for phones to find when the board can't reach its saved Wi-Fi.
+
 ## FPGA firmware V2 build 223 (20 Dec 2026)
 
 - With the SAM mouse socket connected, the Bluetooth game controller works as the SAM's joystick 1 in every game, and its other buttons press keys (B = M, X = N, Y = B, L = Q, R = W, Start = Enter, Select = Space) for games that let you redefine keys.
