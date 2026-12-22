@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 70 (22 Dec 2026)
+
+- WIFISETUP now shows the full address to type into your web browser, starting with http://.
+
 ## Build 68 (22 Dec 2026)
 
 - The Input tab's Live keys have a BREAK button, which stops a running BASIC program.
