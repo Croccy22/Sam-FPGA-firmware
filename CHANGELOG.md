@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 68 (22 Dec 2026)
+
+- The Input tab's Live keys have a BREAK button, which stops a running BASIC program.
+
 ## FPGA firmware V2 build 224 (21 Dec 2026)
 
 - Two Bluetooth game controllers can be used at once: player 2 is the SAM's joystick 2 (keys 1 to 5), with its other buttons on keys of their own.
