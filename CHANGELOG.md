@@ -2,6 +2,10 @@
 
 Newest first.
 
+## FPGA firmware V2 build 228 (23 Dec 2026)
+
+- New: the SAM's screen can be seen live on the web page's Input tab, with screenshots. It needs the newest ESP32 firmware too.
+
 ## FPGA firmware V2 build 227 (23 Dec 2026)
 
 - New: SamFX, a drawing engine for 3D games and demos. It draws lines, solid shapes, textured walls and stretched sprites at speed, for programs written to use it.
