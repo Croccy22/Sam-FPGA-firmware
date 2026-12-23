@@ -2,6 +2,10 @@
 
 Newest first.
 
+## FPGA firmware V2 build 227 (23 Dec 2026)
+
+- New: SamFX, a drawing engine for 3D games and demos. It draws lines, solid shapes, textured walls and stretched sprites at speed, for programs written to use it.
+
 ## Build 70 (22 Dec 2026)
 
 - WIFISETUP now shows the full address to type into your web browser, starting with http://.
