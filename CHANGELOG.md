@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 79 (23 Dec 2026)
+
+- The Input tab has the SAM's whole keyboard, with every key, SHIFT, SYMBOL and CNTRL.
+- The Input tab shows the SAM's screen live, and can save screenshots. Needs FPGA V2 build 228.
+
 ## FPGA firmware V2 build 228 (23 Dec 2026)
 
 - New: the SAM's screen can be seen live on the web page's Input tab, with screenshots. It needs the newest ESP32 firmware too.
