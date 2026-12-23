@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 84 (23 Dec 2026)
+
+- The Input tab has an on-screen joystick for playing games from your phone or computer.
+
 ## Build 81 (23 Dec 2026)
 
 - The Input tab's SAM screen can be used as a trackpad to move the SAM's mouse pointer.
