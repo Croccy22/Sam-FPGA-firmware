@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 81 (23 Dec 2026)
+
+- The Input tab's SAM screen can be used as a trackpad to move the SAM's mouse pointer.
+- The live screen can be set up for your SAM, so mode 3 text is steady (Diagnostics tab, Steady the picture).
+
 ## Build 79 (23 Dec 2026)
 
 - The Input tab has the SAM's whole keyboard, with every key, SHIFT, SYMBOL and CNTRL.
