@@ -2,6 +2,12 @@
 
 Newest first.
 
+## FPGA firmware V2 build 230 (24 Dec 2026)
+
+- The keyboard on the web page's Input tab works in games and programs too, through the MOUSE socket lead.
+- The SAM's sound chip sounds right on the web page.
+- The live screen shows whole pictures, so moving characters are no longer cut in two.
+
 ## Build 84 (23 Dec 2026)
 
 - The Input tab has an on-screen joystick for playing games from your phone or computer.
