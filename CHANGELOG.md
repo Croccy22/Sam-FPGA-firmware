@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 129 (24 Dec 2026)
+
+- Searching for a tune on the Music tab no longer reads its list over and over, and takes about half a second once the list is there.
+- The Music tab shows how old its list of tunes is, with a Refresh list link. It refreshes itself once a month, and you can search meanwhile.
+- The board no longer restarts itself while you listen to the SAM's music from the Music tab.
+
 ## Build 123 (24 Dec 2026)
 
 - The live screen and its controls stay quick while your SAM plays music.
