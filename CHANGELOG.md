@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 123 (24 Dec 2026)
+
+- The live screen and its controls stay quick while your SAM plays music.
+- More memory is free with Bluetooth on, and downloads and updates work with it on: it steps aside and comes back by itself.
+- No more blue box around the on-screen joystick's buttons when you press them.
+
 ## Build 117 (24 Dec 2026)
 
 - The live screen shows whole pictures, so moving characters are no longer cut in two. Needs FPGA V2 build 229.
