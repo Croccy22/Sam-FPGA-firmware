@@ -2,6 +2,31 @@
 
 Newest first.
 
+## Build 117 (24 Dec 2026)
+
+- The live screen shows whole pictures, so moving characters are no longer cut in two. Needs FPGA V2 build 229.
+- The live screen is smoother: Bluetooth makes way for it when no mouse or controller is connected.
+- Turning off the Bluetooth mouse and controllers speeds up Wi-Fi straight away, with no restart.
+- Web pages load several times faster, and no longer stall for a second or two now and then.
+- The live screen is much smoother: only what has changed is sent.
+- A Bluetooth mouse or controller can reconnect while the live screen is open.
+- The Input tab is tidier, with more room for the screen, and a bigger on-screen joystick.
+- Screenshots always include the border.
+- The mouse pointer starts at a slower, easier speed. You can change it with Pointer speed.
+- The keyboard on the Input tab is switched off when the SAM can't use it, so it's easier to scroll past.
+- Hear your SAM as well as see it: tick Toggle Sound on the Input tab.
+- Full screen on the Input tab no longer stretches the picture.
+- The Input tab's trackpad moves the pointer as far as your finger moves.
+- Listening to the board's sound over Wi-Fi has fewer clicks.
+- With the joystick showing on the Input tab, you can scroll the page from anywhere but the pad and buttons.
+- Full screen on a computer shows just the SAM's screen, with nothing else and no scrolling.
+- Sound and the live screen over Wi-Fi no longer stutter, and web pages answer more evenly.
+- Typing in the Input tab's box lights the keys on the on-screen keyboard.
+- The Input tab's keyboard works in games too, through the MOUSE socket lead. Keys that can't be pressed that way are greyed out.
+- The SAM's sound chip sounds right on the web page: no more channels dropping out.
+- In the MOD player, Space goes back as well as Esc.
+- Quick taps on the Input page's keyboard aren't missed in games and programs.
+
 ## FPGA firmware V2 build 230 (24 Dec 2026)
 
 - The keyboard on the web page's Input tab works in games and programs too, through the MOUSE socket lead.
