@@ -2,6 +2,13 @@
 
 Newest first.
 
+## Build 138 (25 Dec 2026)
+
+- The SamFPGA Desktop's File Manager opens folders about four times quicker, and responds as soon as you double-click.
+- Games and programs run from the SamFPGA Desktop again when ADOS Extensions are on.
+- The desktop's MOD Player loads tunes about three times quicker.
+- The File Manager shows up to 240 files in a folder (it was 64), and big folders of SAM files no longer hang it.
+
 ## FPGA firmware V2 build 231 (25 Dec 2026)
 
 - The SD card is much quicker from the web page: copying a disk image on the card takes about 2.5 seconds instead of 21 (with ESP32 build 136 or later).
