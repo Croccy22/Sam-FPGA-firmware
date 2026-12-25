@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 143 (25 Dec 2026)
+
+- Input tab: on phones, the keyboard and joystick give a short buzz as you press, with a Toggle Haptics checkbox to turn it off.
+- The OLED no longer keeps showing a game's picture after the game has been left.
+
 ## Build 140 (25 Dec 2026)
 
 - SamFPGA Desktop: the File Manager lists names in alphabetical order, and the MOD Player's previous and next follow it.
