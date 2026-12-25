@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 233 (25 Dec 2026)
+
+- SamFX, the board's drawing engine for new games and demos, can now fill the SAM's whole 192-line screen (it was 128 lines).
+- SamFX can add see-through pictures on top of one another, for overlapping patterns and effects.
+
 ## Build 143 (25 Dec 2026)
 
 - Input tab: on phones, the keyboard and joystick give a short buzz as you press, with a Toggle Haptics checkbox to turn it off.
