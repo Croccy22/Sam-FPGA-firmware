@@ -2,6 +2,21 @@
 
 Newest first.
 
+## Build 136 (25 Dec 2026)
+
+- The SD Card tab is much quicker: opening big folders, copying files in and deleting folders.
+- The web pages answer about three times quicker while the board's screen shows the status page.
+- Large collections of converted Spectrum games keep all their pictures for the board's screen.
+- A new Spectrum ROM shows in the list as soon as it's uploaded.
+- The Wi-Fi tab keeps what you typed if a fixed address isn't right, and nothing is changed.
+- Listening on a phone while the board is busy is steadier.
+- Dialling again straight after cancelling a call can't connect you to the old number.
+- Videos can now use the copper to show up to 128 colours on screen, with each line picking its own colours (FPGA build 213 or later; use --copper no for videos that play on any board).
+- Videos with pans or big moving objects get fresh colours as they need them (--refresh).
+- Copying a disk image on the SD card takes about 2.5 seconds instead of 21, with FPGA build 231. Copying files in and out is quicker too.
+- Web pages wait less while the SD card is busy.
+- Resetting the SAM while files are being copied on the SD card no longer stops the copy.
+
 ## Build 129 (24 Dec 2026)
 
 - Searching for a tune on the Music tab no longer reads its list over and over, and takes about half a second once the list is there.
