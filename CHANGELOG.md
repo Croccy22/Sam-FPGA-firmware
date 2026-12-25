@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 231 (25 Dec 2026)
+
+- The SD card is much quicker from the web page: copying a disk image on the card takes about 2.5 seconds instead of 21 (with ESP32 build 136 or later).
+- The SAM still comes first: it can use the card while files are being copied.
+
 ## Build 136 (25 Dec 2026)
 
 - The SD Card tab is much quicker: opening big folders, copying files in and deleting folders.
