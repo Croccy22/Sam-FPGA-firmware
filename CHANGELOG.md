@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 140 (25 Dec 2026)
+
+- SamFPGA Desktop: the File Manager lists names in alphabetical order, and the MOD Player's previous and next follow it.
+- SamFPGA Desktop: the pointer turns into an hourglass while the card is working.
+- SamFPGA Desktop: every key works from the web page's Input tab, including punctuation, DELETE, ESC, TAB and the function keys.
+
 ## Build 138 (25 Dec 2026)
 
 - The SamFPGA Desktop's File Manager opens folders about four times quicker, and responds as soon as you double-click.
