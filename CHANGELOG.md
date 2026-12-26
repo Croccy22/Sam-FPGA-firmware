@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 182 (26 Dec 2026)
+
+- Videos saved with Record keep their sound in step when the SAM is silent at the start or part way through.
+
 ## Build 180 (26 Dec 2026)
 
 - In Full screen on a phone, you can use the whole screen as the trackpad, so your thumb doesn't cover the picture.
