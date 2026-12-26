@@ -2,6 +2,15 @@
 
 Newest first.
 
+## Build 178 (26 Dec 2026)
+
+- The Input tab has a Reset button, beside Full screen, that restarts your SAM after asking you to confirm.
+- On a computer, the Input tab's joystick now uses Ctrl to fire, and Space presses the SAM's Space key.
+- Listen on the Music tab no longer starts with a moment of what you were hearing last time.
+- Auto adjust now has its own card at the bottom of the Input tab. It shows its own test screen on your SAM, finds the best setting, then restarts your SAM as normal.
+- The Input tab has a Record button that saves a video of your SAM's screen, with its sound.
+- The SAM's screen on the Input tab is smoother, and with the new FPGA firmware it no longer breaks up in busy games and demos.
+
 ## Build 163 (26 Dec 2026)
 
 - Load MOD Player on the Music tab now tells you when the player has loaded, or that it timed out.
