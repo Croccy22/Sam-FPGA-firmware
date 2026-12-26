@@ -2,6 +2,11 @@
 
 Newest first.
 
+## FPGA firmware V2 build 237 (26 Dec 2026)
+
+- The SAM's screen on the web page now shows only complete pictures, so busy games and demos no longer break up.
+- The link between the FPGA and the ESP32 is more than twice as fast.
+
 ## Build 178 (26 Dec 2026)
 
 - The Input tab has a Reset button, beside Full screen, that restarts your SAM after asking you to confirm.
