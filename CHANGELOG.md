@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 184 (26 Dec 2026)
+
+- Videos saved with Record now show their correct length in galleries and file lists.
+- Sound in recordings is full quality on devices that were saving it muffled.
+
 ## Build 182 (26 Dec 2026)
 
 - Videos saved with Record keep their sound in step when the SAM is silent at the start or part way through.
