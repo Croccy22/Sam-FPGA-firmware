@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 154 (26 Dec 2026)
+
+- Web page, Input tab: keys light up blue as you press them, like the joystick's buttons.
+
 ## Build 152 (26 Dec 2026)
 
 - SamFPGA Desktop: three new full-screen screensavers, Flying Logos, 3D Shapes and Mystify, plus Random, with a Preview button in the Control Panel (needs FPGA V2 build 233).
