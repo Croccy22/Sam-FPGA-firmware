@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 161 (26 Dec 2026)
+
+- Web page: "Steady the picture" is now a single "Auto adjust" button at the bottom of the Input tab. Use it if small text shimmers in the picture there.
+
 ## Build 159 (26 Dec 2026)
 
 - SamFPGA Desktop: SAM BASIC now opens with nothing listed, ready to type in, and saves to the SD card's main folder.
