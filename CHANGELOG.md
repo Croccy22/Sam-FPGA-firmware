@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 192 (26 Dec 2026)
+
+- The level bars behind the MOD player's notes are dimmer, so the notes are easier to read.
+
 ## Build 191 (26 Dec 2026)
 
 - The MOD player's notes screen (F4) can show moving level bars or a scope for each channel behind the notes. Press E to change it; it's remembered.
