@@ -2,6 +2,13 @@
 
 Newest first.
 
+## Build 152 (26 Dec 2026)
+
+- SamFPGA Desktop: three new full-screen screensavers, Flying Logos, 3D Shapes and Mystify, plus Random, with a Preview button in the Control Panel (needs FPGA V2 build 233).
+- SAMterm: every key works from the web page's Input tab, including the function keys, punctuation, ESC, TAB, DELETE and CONTROL with a letter.
+- SamFPGA Desktop: quitting SAMterm with F0 takes you back to the desktop.
+- SamFPGA Desktop: Mystify is the screensaver you start with, and small mouse nudges no longer end a screensaver.
+
 ## FPGA firmware V2 build 233 (25 Dec 2026)
 
 - SamFX, the board's drawing engine for new games and demos, can now fill the SAM's whole 192-line screen (it was 128 lines).
