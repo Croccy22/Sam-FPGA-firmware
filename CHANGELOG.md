@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 157 (26 Dec 2026)
+
+- The OLED screen now looks after itself: it always dims (5 minutes at most) and goes to the screensaver (15 minutes at most), so "Never" has gone from the Display tab.
+- The OLED's equaliser dims after your Dim After time and keeps moving while the music plays.
+- Archive tab: ticking a title no longer scrolls the page, so it's easy to pick several. Click the title itself to go down to its picture and details.
+
 ## Build 154 (26 Dec 2026)
 
 - Web page, Input tab: keys light up blue as you press them, like the joystick's buttons.
