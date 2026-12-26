@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 159 (26 Dec 2026)
+
+- SamFPGA Desktop: SAM BASIC now opens with nothing listed, ready to type in, and saves to the SD card's main folder.
+- Type DESKTOP in BASIC to go to the SamFPGA Desktop.
+
 ## Build 157 (26 Dec 2026)
 
 - The OLED screen now looks after itself: it always dims (5 minutes at most) and goes to the screensaver (15 minutes at most), so "Never" has gone from the Display tab.
