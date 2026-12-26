@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 191 (26 Dec 2026)
+
+- The MOD player's notes screen (F4) can show moving level bars or a scope for each channel behind the notes. Press E to change it; it's remembered.
+- The MOD player's Radio Station screen now says it plays MODs from Modland or your card.
+
 ## Build 188 (26 Dec 2026)
 
 - Every key on the Input tab now works in the MOD player, including Esc and the F keys. Space no longer acts as Esc.
