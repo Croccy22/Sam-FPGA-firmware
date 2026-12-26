@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 188 (26 Dec 2026)
+
+- Every key on the Input tab now works in the MOD player, including Esc and the F keys. Space no longer acts as Esc.
+- Sound and the key buzz on the Input tab are now always on, so their two checkboxes have gone.
+
 ## Build 184 (26 Dec 2026)
 
 - Videos saved with Record now show their correct length in galleries and file lists.
