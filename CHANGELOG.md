@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 180 (26 Dec 2026)
+
+- In Full screen on a phone, you can use the whole screen as the trackpad, so your thumb doesn't cover the picture.
+
 ## FPGA firmware V2 build 237 (26 Dec 2026)
 
 - The SAM's screen on the web page now shows only complete pictures, so busy games and demos no longer break up.
