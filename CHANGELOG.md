@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 163 (26 Dec 2026)
+
+- Load MOD Player on the Music tab now tells you when the player has loaded, or that it timed out.
+
 ## Build 161 (26 Dec 2026)
 
 - Web page: "Steady the picture" is now a single "Auto adjust" button at the bottom of the Input tab. Use it if small text shimmers in the picture there.
