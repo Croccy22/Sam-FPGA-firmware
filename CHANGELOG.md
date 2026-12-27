@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 202 (27 Dec 2026)
+
+- The Update tab has a link to Sam Companion, the app for Android phones and tablets.
+
 ## Build 196 (27 Dec 2026)
 
 - MOD player: choosing another tune after one has played now plays the tune you picked.
