@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 193 (27 Dec 2026)
+
+- The MOD player now shows the level bars behind the notes to start with. Press E to change it, and your choice is remembered.
+
 ## Build 192 (26 Dec 2026)
 
 - The level bars behind the MOD player's notes are dimmer, so the notes are easier to read.
