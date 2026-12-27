@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 206 (27 Dec 2026)
+
+- SAMterm and the MOD Player keep the Input tab's full keyboard when the board restarts, after an update for example.
+
 ## Build 203 (27 Dec 2026)
 
 - The live screen's sound is smoother, and no longer falls a second behind the picture after a Wi-Fi hiccup.
