@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 196 (27 Dec 2026)
+
+- MOD player: choosing another tune after one has played now plays the tune you picked.
+- MOD player: it opens in the folder you last played from again.
+
 ## Build 194 (27 Dec 2026)
 
 - The Load MOD Player button now shows Loading, Loaded or Failed on the button itself, with the reason underneath if it fails.
