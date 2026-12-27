@@ -1,10 +1,10 @@
 {
-  "build": 14,
-  "version": "2.12",
+  "build": 15,
+  "version": "2.13",
   "min_sdk": 29,
-  "size": 9505590,
-  "sha256": "8612e8c13585669158afa4fb3f6dacbcafbaef4b89c57187e11dd640e402edc1",
-  "date": "2026-12-27 23:21 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-14/SamCompanion.apk",
-  "notes": "Music: if you pick something and the MOD player isn't loaded, the app offers to load it and then plays your choice."
+  "size": 9505594,
+  "sha256": "b55b09e046a41d2628d3f8715ba31f0a58576ff602aa3743bf2fc69b21e90326",
+  "date": "2026-12-27 23:28 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-15/SamCompanion.apk",
+  "notes": "SD Card: the Paste button keeps its size.\nMusic: if you pick something and the MOD player isn't loaded, the app offers to load it and then plays your choice."
 }
