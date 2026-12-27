@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 211 (27 Dec 2026)
+
+- Internet radio starts much sooner: the first tune could be more than a minute late.
+- The Music tab says so when the MOD player isn't there to start a tune.
+- Save to favourites puts the tune in your folder straight away, instead of when it finishes.
+
 ## Build 208 (27 Dec 2026)
 
 - On a computer, Full screen on the Input tab now takes your keyboard and mouse straight away, until you press Escape.
