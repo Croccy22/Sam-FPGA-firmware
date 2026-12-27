@@ -1,0 +1,10 @@
+{
+  "build": 9,
+  "version": "2.7",
+  "min_sdk": 29,
+  "size": 9467788,
+  "sha256": "82e9b9e09984149341350bb7bff823479b17e85d1f15e72b63e6082d9f38edaa",
+  "date": "2026-12-27 18:57 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-9/SamCompanion.apk",
+  "notes": "Updates itself: when there is a newer version, Status has an Update button."
+}
