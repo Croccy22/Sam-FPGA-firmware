@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 194 (27 Dec 2026)
+
+- The Load MOD Player button now shows Loading, Loaded or Failed on the button itself, with the reason underneath if it fails.
+
 ## Build 193 (27 Dec 2026)
 
 - The MOD player now shows the level bars behind the notes to start with. Press E to change it, and your choice is remembered.
