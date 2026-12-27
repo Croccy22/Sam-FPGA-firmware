@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 208 (27 Dec 2026)
+
+- On a computer, Full screen on the Input tab now takes your keyboard and mouse straight away, until you press Escape.
+
 ## Build 206 (27 Dec 2026)
 
 - SAMterm and the MOD Player keep the Input tab's full keyboard when the board restarts, after an update for example.
