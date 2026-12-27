@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 203 (27 Dec 2026)
+
+- The live screen's sound is smoother, and no longer falls a second behind the picture after a Wi-Fi hiccup.
+
 ## Build 202 (27 Dec 2026)
 
 - The Update tab has a link to Sam Companion, the app for Android phones and tablets.
