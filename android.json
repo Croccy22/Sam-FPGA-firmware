@@ -1,10 +1,10 @@
 {
-  "build": 10,
-  "version": "2.8",
+  "build": 11,
+  "version": "2.9",
   "min_sdk": 29,
-  "size": 9468840,
-  "sha256": "a25d3a30ac2bddcb6cb96ff25147a28886019629c478c303026e9aedf06ab988",
-  "date": "2026-12-27 19:18 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-10/SamCompanion.apk",
-  "notes": "Input: the SAM's keyboard keeps its size while you type."
+  "size": 9493638,
+  "sha256": "1dfe3faae52d15b50ccf2c9956e2cacc9055e97f4602567f8f5c479b48fdb5fc",
+  "date": "2026-12-27 19:43 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-11/SamCompanion.apk",
+  "notes": "A new icon: a SAM Coupé in pixel art."
 }
