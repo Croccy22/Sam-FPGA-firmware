@@ -1,10 +1,10 @@
 {
-  "build": 13,
-  "version": "2.11",
+  "build": 14,
+  "version": "2.12",
   "min_sdk": 29,
-  "size": 9503406,
-  "sha256": "f64e85899eec44a51f45cb72450b32654d509adf830e37f4a48c329fa8a84bed",
-  "date": "2026-12-27 20:25 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-13/SamCompanion.apk",
-  "notes": "Input: turn the phone sideways and the SAM's keyboard is split either side of the picture. Under the three dots you can swap it for the joystick, or have only the picture."
+  "size": 9505590,
+  "sha256": "8612e8c13585669158afa4fb3f6dacbcafbaef4b89c57187e11dd640e402edc1",
+  "date": "2026-12-27 23:21 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-14/SamCompanion.apk",
+  "notes": "Music: if you pick something and the MOD player isn't loaded, the app offers to load it and then plays your choice."
 }
