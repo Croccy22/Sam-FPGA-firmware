@@ -1,10 +1,10 @@
 {
-  "build": 12,
-  "version": "2.10",
+  "build": 13,
+  "version": "2.11",
   "min_sdk": 29,
-  "size": 9493878,
-  "sha256": "c9c44f6375f24c3e9debbeecec5dcc6d5f148c9d46a3cf84f77d86c18cce9aea",
-  "date": "2026-12-27 20:07 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-12/SamCompanion.apk",
-  "notes": "Input: the letters on the SAM's keyboard line up along each row."
+  "size": 9503406,
+  "sha256": "f64e85899eec44a51f45cb72450b32654d509adf830e37f4a48c329fa8a84bed",
+  "date": "2026-12-27 20:25 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-13/SamCompanion.apk",
+  "notes": "Input: turn the phone sideways and the SAM's keyboard is split either side of the picture. Under the three dots you can swap it for the joystick, or have only the picture."
 }
