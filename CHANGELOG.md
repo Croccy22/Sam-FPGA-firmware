@@ -2,6 +2,10 @@
 
 Newest first.
 
+## FPGA firmware V2 build 238 (28 Dec 2026)
+
+- The live screen and Listen now play speech and other samples from the SAM's sound chip, and the SAM's beeper.
+
 ## Build 211 (27 Dec 2026)
 
 - Internet radio starts much sooner: the first tune could be more than a minute late.
