@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 214 (28 Dec 2026)
+
+- The live screen plays speech and other samples from the SAM's sound chip, and its beeper (needs FPGA V2 build 238).
+- The ESP32 firmware is now version 2.0 Beta.
+
 ## FPGA firmware V2 build 238 (28 Dec 2026)
 
 - The live screen and Listen now play speech and other samples from the SAM's sound chip, and the SAM's beeper.
