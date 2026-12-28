@@ -1,10 +1,10 @@
 {
-  "build": 17,
-  "version": "2.15",
+  "build": 18,
+  "version": "2.16",
   "min_sdk": 29,
-  "size": 9509030,
-  "sha256": "e67981169d0cb3dd6d648c62293000a54d77bcf411d786a6ff56fb6363d101f0",
-  "date": "2026-12-28 02:53 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-17/SamCompanion.apk",
-  "notes": "Input: a NO SIGNAL test card when the SAM is switched off.\nSD Card: choose whether the SAM starts up in BASIC or the SamFPGA Desktop, under the three dots."
+  "size": 9508002,
+  "sha256": "6ef622ef571fe9ef569e8a2a71d62ce5fc4d0de3a6dd21a81e14a61a4231d8b9",
+  "date": "2026-12-28 03:26 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-18/SamCompanion.apk",
+  "notes": "SD Card: a \"..\" folder at the top of the list takes you up a level.\nInput: the picture is always a trackpad, and there are buttons for Screenshot and Record. The phone's own keyboard is under the three dots."
 }
