@@ -1,10 +1,10 @@
 {
-  "build": 19,
-  "version": "2.17",
+  "build": 20,
+  "version": "2.18",
   "min_sdk": 29,
-  "size": 9508162,
-  "sha256": "837226f164e3f6de1c7f9315a6f2d84bfca65b3082ed20a1aa5900b01cf61f46",
-  "date": "2026-12-28 05:00 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-19/SamCompanion.apk",
-  "notes": "Input: speech and other samples played on the SAM's sound chip are heard properly, and so is its beeper (needs FPGA firmware V2 build 238)."
+  "size": 9513290,
+  "sha256": "8c354e96dc65b986b4d5843ce8caae12e0d85be90eb6ba2908de80f54fbf1797",
+  "date": "2026-12-28 11:25 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-20/SamCompanion.apk",
+  "notes": "Music: a button greys out as soon as it's pressed, and stays that way while the tune is getting started."
 }
