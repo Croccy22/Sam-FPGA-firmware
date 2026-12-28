@@ -1,10 +1,10 @@
 {
-  "build": 16,
-  "version": "2.14",
+  "build": 17,
+  "version": "2.15",
   "min_sdk": 29,
-  "size": 9502838,
-  "sha256": "36cbb6985aef30110fae9cec78a340cd3c5e5dad1386747ca0d1f7c30106b1e3",
-  "date": "2026-12-28 00:00 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-16/SamCompanion.apk",
-  "notes": "Music: the Load MOD Player button has gone. Pick something to play and the app offers to load the player if it's needed."
+  "size": 9509030,
+  "sha256": "e67981169d0cb3dd6d648c62293000a54d77bcf411d786a6ff56fb6363d101f0",
+  "date": "2026-12-28 02:53 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-17/SamCompanion.apk",
+  "notes": "Input: a NO SIGNAL test card when the SAM is switched off.\nSD Card: choose whether the SAM starts up in BASIC or the SamFPGA Desktop, under the three dots."
 }
