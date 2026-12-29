@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 217 (29 Dec 2026)
+
+- The SamFPGA Desktop has a new start-up sound. The old chimes are still there, in the Control Panel under Sound.
+
 ## Build 214 (28 Dec 2026)
 
 - The live screen plays speech and other samples from the SAM's sound chip, and its beeper (needs FPGA V2 build 238).
