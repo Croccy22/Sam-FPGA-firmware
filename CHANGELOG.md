@@ -2,6 +2,12 @@
 
 Newest first.
 
+## Build 224 (29 Dec 2026)
+
+- The small Xbox Nano controller now pairs and works.
+- Find controllers now starts looking on the first press.
+- Pressing Find mice no longer drops a mouse that's already connected.
+
 ## Build 220 (29 Dec 2026)
 
 - WIFISETUP shows your Wi-Fi password as stars while you type it.
