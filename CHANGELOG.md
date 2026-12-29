@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 220 (29 Dec 2026)
+
+- WIFISETUP shows your Wi-Fi password as stars while you type it.
+
 ## Build 217 (29 Dec 2026)
 
 - The SamFPGA Desktop has a new start-up sound. The old chimes are still there, in the Control Panel under Sound.
