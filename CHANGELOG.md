@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 234 (30 Dec 2026)
+
+- Small fixes and improvements.
+
 ## Build 233 (30 Dec 2026)
 
 - Show hidden files on the SD Card page and in Sam Companion now shows the .info files that go with SAM files, so you can copy them off the card.
