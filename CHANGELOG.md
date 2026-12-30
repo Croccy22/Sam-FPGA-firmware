@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 230 (30 Dec 2026)
+
+- MOD player: the scope behind the tracker screen no longer shows black gaps.
+
 ## Build 227 (30 Dec 2026)
 
 - Programs typed in after choosing SAM BASIC on the Desktop now work properly. Before, the second line you typed could be lost.
