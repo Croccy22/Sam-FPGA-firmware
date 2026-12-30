@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 227 (30 Dec 2026)
+
+- Programs typed in after choosing SAM BASIC on the Desktop now work properly. Before, the second line you typed could be lost.
+
 ## Build 224 (29 Dec 2026)
 
 - The small Xbox Nano controller now pairs and works.
