@@ -1,10 +1,10 @@
 {
-  "build": 21,
-  "version": "2.19",
+  "build": 22,
+  "version": "2.20",
   "min_sdk": 29,
-  "size": 9513818,
-  "sha256": "32f744aac6075a33d13bf451caeedb2b378ae1bbce814acfca7624167ae6ea6d",
-  "date": "2026-12-30 03:56 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-21/SamCompanion.apk",
-  "notes": "Input: with the phone's own keyboard open, the SAM's keyboard is put away instead of being squashed under the picture."
+  "size": 9521490,
+  "sha256": "4089dde13258fc3bd65de3dd8b669ea13a86d827ced03834c276db59ae028c4a",
+  "date": "2026-12-30 05:47 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-22/SamCompanion.apk",
+  "notes": "SD Card: a progress bar while files are copied from the phone."
 }
