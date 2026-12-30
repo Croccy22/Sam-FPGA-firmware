@@ -1,10 +1,10 @@
 {
-  "build": 20,
-  "version": "2.18",
+  "build": 21,
+  "version": "2.19",
   "min_sdk": 29,
-  "size": 9513290,
-  "sha256": "8c354e96dc65b986b4d5843ce8caae12e0d85be90eb6ba2908de80f54fbf1797",
-  "date": "2026-12-28 11:25 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-20/SamCompanion.apk",
-  "notes": "Music: a button greys out as soon as it's pressed, and stays that way while the tune is getting started."
+  "size": 9513818,
+  "sha256": "32f744aac6075a33d13bf451caeedb2b378ae1bbce814acfca7624167ae6ea6d",
+  "date": "2026-12-30 03:56 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-21/SamCompanion.apk",
+  "notes": "Input: with the phone's own keyboard open, the SAM's keyboard is put away instead of being squashed under the picture."
 }
