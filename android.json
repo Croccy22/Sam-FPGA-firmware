@@ -1,10 +1,10 @@
 {
-  "build": 22,
-  "version": "2.20",
+  "build": 23,
+  "version": "2.21",
   "min_sdk": 29,
-  "size": 9521490,
-  "sha256": "4089dde13258fc3bd65de3dd8b669ea13a86d827ced03834c276db59ae028c4a",
-  "date": "2026-12-30 05:47 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-22/SamCompanion.apk",
-  "notes": "SD Card: a progress bar while files are copied from the phone."
+  "size": 9550326,
+  "sha256": "721445ad3dd0f25f71a8cbb98d88d2ff657a61ead422b8ddf4460bad3c952658",
+  "date": "2026-12-30 17:51 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-23/SamCompanion.apk",
+  "notes": "The app's icon has the SAM fpga writing under the SAM."
 }
