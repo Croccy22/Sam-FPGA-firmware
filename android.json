@@ -1,10 +1,10 @@
 {
-  "build": 23,
-  "version": "2.21",
+  "build": 24,
+  "version": "2.22",
   "min_sdk": 29,
-  "size": 9550326,
-  "sha256": "721445ad3dd0f25f71a8cbb98d88d2ff657a61ead422b8ddf4460bad3c952658",
-  "date": "2026-12-30 17:51 UTC",
-  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-23/SamCompanion.apk",
-  "notes": "The app's icon has the SAM fpga writing under the SAM."
+  "size": 9555898,
+  "sha256": "5e0be15d8b710e9886c8f7c0fa2a12b1a648ba1c3c845d7f17f8bb822976134d",
+  "date": "2026-12-31 00:33 UTC",
+  "url": "https://github.com/Croccy22/Sam-FPGA-firmware/releases/download/android-24/SamCompanion.apk",
+  "notes": "SD Card: hold a file to pick it, tap any others, then Download puts them all on the phone."
 }
