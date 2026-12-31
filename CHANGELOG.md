@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 235 (31 Dec 2026)
+
+- The Desktop's File Manager buttons now press in when you click them.
+
 ## Build 234 (30 Dec 2026)
 
 - Small fixes and improvements.
