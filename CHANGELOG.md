@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 236 (31 Dec 2026)
+
+- Every button in the Desktop now presses in when you click it, not just the File Manager's.
+
 ## Build 235 (31 Dec 2026)
 
 - The Desktop's File Manager buttons now press in when you click them.
