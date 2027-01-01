@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Build 238 (1 Jan 2027)
+
+- Lemmings can now be converted with SamFPGA Enhanced graphics: smooth at the Amiga's speed, up to 100 lemmings, and levels that load much faster.
+- Lemmings' convert box now has one tick for SamFPGA Enhanced graphics, with Amiga sound as an extra; leave it off for the standard SAM version.
+
 ## Build 237 (1 Jan 2027)
 
 - Fixed a rare fault where the Radio Station stopped waiting for the SAM while it was still loading a tune.
