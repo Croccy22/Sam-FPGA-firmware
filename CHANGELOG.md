@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 237 (1 Jan 2027)
+
+- Fixed a rare fault where the Radio Station stopped waiting for the SAM while it was still loading a tune.
+
 ## Build 236 (31 Dec 2026)
 
 - Every button in the Desktop now presses in when you click it, not just the File Manager's.
