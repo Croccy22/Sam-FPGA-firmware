@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 240 (2 Jan 2027)
+
+- The SamFPGA Enhanced version of Lemmings has a new logo on its title screen.
+
 ## Build 238 (1 Jan 2027)
 
 - Lemmings can now be converted with SamFPGA Enhanced graphics: smooth at the Amiga's speed, up to 100 lemmings, and levels that load much faster.
