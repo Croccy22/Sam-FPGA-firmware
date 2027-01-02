@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Build 241 (2 Jan 2027)
+
+- Small fixes and improvements.
+
 ## Build 240 (2 Jan 2027)
 
 - The SamFPGA Enhanced version of Lemmings has a new logo on its title screen.
